@@ -3,7 +3,7 @@
     "id": 101,
     "title": "기생충",
     "posterUrl": "https://raw.githubusercontent.com/yoojin1212-collab/MovieRecordApp/main/parasite.jpg",
-    "rating": 4.5,
+    "rating": 5,
     "review": "상승과 하강으로 명징하게 직조해낸 신랄하면서 처연한 계급 우화",
     "watchedDate": "2026-12-03",
     "wishList": false
@@ -12,7 +12,7 @@
     "id": 102,
     "title": "인터스텔라",
     "posterUrl": "https://raw.githubusercontent.com/yoojin1212-collab/MovieRecordApp/main/interstellar.jpg",
-    "rating": 4.0,
+    "rating": 4,
     "review": "SF를 향한 놀란의 웅대한 꿈. 그 한 가운데 자리한 가족 영화의 간절한 순간",
     "watchedDate": "2026-12-03",
     "wishList": false
@@ -21,7 +21,7 @@
     "id": 103,
     "title": "왕과 사는 남자",
     "posterUrl": "https://raw.githubusercontent.com/yoojin1212-collab/MovieRecordApp/main/thekingswarden.jpg",
-    "rating": 3.0,
+    "rating": 3,
     "review": "끝내 마음 깊은 곳의 현을 제대로 울린다.",
     "watchedDate": "2026-12-03",
     "wishList": false
@@ -30,7 +30,7 @@
     "id": 104,
     "title": "파묘",
     "posterUrl": "https://raw.githubusercontent.com/yoojin1212-collab/MovieRecordApp/main/exhuma.jpg",
-    "rating": 2.5,
+    "rating": 3,
     "review": "허리가 끊겨 양분된 후 힘 못 쓰는 이야기, 편의적 보이스 오버로 시각적 상상력을 대체한 맥없는 클라이맥스",
     "watchedDate": "2026-12-03",
     "wishList": false
