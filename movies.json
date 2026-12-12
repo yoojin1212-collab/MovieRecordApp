@@ -5,7 +5,7 @@
     "posterUrl": "https://raw.githubusercontent.com/yoojin1212-collab/MovieRecordApp/main/parasite.jpg",
     "rating": 5,
     "review": "상승과 하강으로 명징하게 직조해낸 신랄하면서 처연한 계급 우화",
-    "watchedDate": "2026-12-03",
+    "watchedDate": "2026-12-06",
     "wishList": false
   },
   {
@@ -32,7 +32,61 @@
     "posterUrl": "https://raw.githubusercontent.com/yoojin1212-collab/MovieRecordApp/main/exhuma.jpg",
     "rating": 3,
     "review": "허리가 끊겨 양분된 후 힘 못 쓰는 이야기, 편의적 보이스 오버로 시각적 상상력을 대체한 맥없는 클라이맥스",
-    "watchedDate": "2026-12-03",
+    "watchedDate": "2026-12-01",
+    "wishList": false
+  },
+  {
+    "id": 105,
+    "title": "치이카와: 인어섬의 비밀",
+    "posterUrl": "https://raw.githubusercontent.com/yoojin1212-collab/MovieRecordApp/main/chiikawa.jpg",
+    "rating": 3,
+    "review": "깨물어주고 싶게 귀여운 세계를 깨물었을 때 시큼쌉쌀하게 흘러내리는 비애.",
+    "watchedDate": "2026-12-04",
+    "wishList": false
+  },
+  {
+    "id": 107,
+    "title": "대도시의 사랑법",
+    "posterUrl": "https://raw.githubusercontent.com/yoojin1212-collab/MovieRecordApp/main/Loveinthebigcity.jpg",
+    "rating": 5,
+    "review": "나답게 살았던 시절에 바치는 사랑의 축가.",
+    "watchedDate": "2026-12-09",
+    "wishList": false
+  },
+  {
+    "id": 108,
+    "title": "해피엔드",
+    "posterUrl": "https://raw.githubusercontent.com/yoojin1212-collab/MovieRecordApp/main/Happyend.jpg",
+    "rating": 4,
+    "review": "함께할 시간이 얼마 남지 않은 것을 모르는 존재들의 소리 가득 아우성.",
+    "watchedDate": "2026-12-10",
+    "wishList": false
+  },
+  {
+    "id": 109,
+    "title": "도둑들",
+    "posterUrl": "https://raw.githubusercontent.com/yoojin1212-collab/MovieRecordApp/main/Thetheives.jpg",
+    "rating": 5,
+    "review": "일일이 탄력을 부여하며 공 10개를 흥미진진하게 저글링한다.",
+    "watchedDate": "2026-12-12",
+    "wishList": false
+  },
+  {
+    "id": 110,
+    "title": "호프",
+    "posterUrl": "https://raw.githubusercontent.com/yoojin1212-collab/MovieRecordApp/main/hope.jpg",
+    "rating": 3,
+    "review": "후진 없는 희망의 트럭.",
+    "watchedDate": "2026-12-11",
+    "wishList": false
+  },
+  {
+    "id": 109,
+    "title": "타짜",
+    "posterUrl": "https://raw.githubusercontent.com/yoojin1212-collab/MovieRecordApp/main/Thewarofflower.jpg",
+    "rating": 4,
+    "review": "핏발과 끗발, 도박에 열중한 염세주의자가 없는 이유.",
+    "watchedDate": "2026-12-10",
     "wishList": false
   }
 ]
